@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jammin n' Manhattan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #8D5B4C;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            color: #5A2A27;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #5A2A27;
+            font-size: 1.1em;
+        }
+
+        .gallery {
+            column-count: 4;
+            column-gap: 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: #B07E6D;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            break-inside: avoid;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+        }
+
+        .card-image {
+            width: 100%;
+            display: block;
+            background: #e0e0e0;
+            min-height: 200px;
+        }
+
+        .card-content {
+            padding: 16px;
+        }
+
+        .card-title {
+            font-size: 1.1em;
+            font-weight: 600;
+            color: #5A2A27;
+            margin-bottom: 8px;
+        }
+
+        .card-description {
+            color: #5A2A27;
+            font-size: 0.95em;
+            line-height: 1.5;
+        }
+
+        @media (max-width: 1200px) {
+            .gallery {
+                column-count: 3;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .gallery {
+                column-count: 2;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .gallery {
+                column-count: 1;
+            }
+        }
+    .back-button {
+        position: fixed;
+        top: 20px;
+        left: 20px;
+        text-decoration: none;
+        background-color: #5A2A27;
+        color: #B07E6D;
+        padding: 10px 20px;
+        border-radius: 5px;
+        font-family: 'Poppins', sans-serif;
+        z-index: 1000;
+    }
+    .back-button:hover {
+        background-color: #774E40;
+    }
+    </style>
+</head>
+<body>
+   <a href="https://cortn292.github.io/c1i/" class="back-button">← Back to Home</a>
+  
+    <header>
+        <h1>Part Five</h1>
+        <p class="subtitle">Push Through.</p>
+    </header>
+
+    <div class="gallery">
+        <div class="card">
+            <img src="https://i.pinimg.com/564x/ba/47/c6/ba47c60ea0ca689daf66ff50ab1c43d3.jpg" class="no-hands">
+            <div class="card-content">
+                <h3 class="card-title">Song of the Day</h3>
+                <p class="card-description">Wine Pon You By Doja Cat</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://media.discordapp.net/attachments/801582216525774921/1430268660798324898/562714DA-B7D7-4984-B179-22C0448700FE.jpg?ex=68f928fd&is=68f7d77d&hm=5be47b02a962acd07730b75006445c4a566cd934dbd711c58669a69a40de9ff9&=&format=webp&width=2212&height=1178" alt="Hyena" class="card-image">
+            <div class="card-content">
+                <h3 class="card-title">Part 2</h3>
+                <p class="card-description">Told you the second edit was better!! </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://media.discordapp.net/attachments/801582216525774921/1430268699323138171/IMG_1356.jpg?ex=68f92907&is=68f7d787&hm=8997cec9ccaafe2d8785115379bfa5c85b40791a05d157421e3dc13024ef7896&=&format=webp&width=1308&height=1744" alt="Moth" class="card-image">
+            <div class="card-content">
+                <h3 class="card-title">Another Outfit</h3>
+                <p class="card-description">I fear I ate down in most of these.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://media.discordapp.net/attachments/801582216525774921/1430268738560725127/IMG_1402.png?ex=68f92910&is=68f7d790&hm=244b0cf1a60ed8d35c9fb46cebaa812da866d515c985215944d737e90658a212&=&format=webp&quality=lossless&width=350&height=600">
+            <div class="card-content">
+                <h3 class="card-title">The Mangle</h3>
+                <p class="card-description">Preparing myself for the SECOND FNAF movie...With my favorite character.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://media.discordapp.net/attachments/801582216525774921/1430268761151115456/IMG_1405.png?ex=68f92915&is=68f7d795&hm=fdad30b5a6a076f6bb441caaa1f1b4f381a9dc9ceee15c0fa0fe5a6739bb7083&=&format=webp&quality=lossless&width=1144&height=1744" class="card-image">
+            <div class="card-content">
+                <h3 class="card-title">No Kings</h3>
+                <p class="card-description">Saw this picture on someones story that I know, It's very interesting to look at the posters and how people dress up during No Kings day.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://media.discordapp.net/attachments/801582216525774921/1430268784740143245/IMG_1404.jpg?ex=68f9291b&is=68f7d79b&hm=b6896c0633eebd63581f5193c9851141ddb15c049d702e6c8553d586c45573bc&=&format=webp&width=1140&height=740" class="card-image">
+            <div class="card-content">
+                <h3 class="card-title">Absol</h3>
+                <p class="card-description">Was searching for cool pokemon pictures and I found my favorite pokemon is this sick art.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://media.discordapp.net/attachments/801582216525774921/1430268827144425533/IMG_1418.jpg?ex=68f92925&is=68f7d7a5&hm=106017eb255c4d29f0e389f2ccce038741bdf40c1b5b1947670cfef34ff5ec97&=&format=webp&width=1308&height=1744" alt="Lake view" class="card-image">
+            <div class="card-content">
+                <h3 class="card-title">Tattoo Design</h3>
+                <p class="card-description">An Actual tattoo design sketch I did at work for someone I know. I refined it later. You'll see...</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://media.discordapp.net/attachments/801582216525774921/1430268872535052388/IMG_1414.png?ex=68f92930&is=68f7d7b0&hm=ed1afa158951c669e81ab08eb650a24728b4a7889a8c701f3efd51f8bceac29a&=&format=webp&quality=lossless&width=1936&height=1576" class="card-image">
+            <div class="card-content">
+                <h3 class="card-title">Heh.</h3>
+                <p class="card-description">That damn smirk...</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
